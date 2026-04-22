@@ -25,7 +25,7 @@ class Category(object):
         Returns:
             long: ID of the category
         """
-        return self.id
+        pass
 
     def getName(self):
         """ Returns the name of the category
@@ -33,7 +33,7 @@ class Category(object):
         Returns:
             str: name of the category
         """
-        return self.name
+        pass
 
     def getSubcategories(self):
         """ Returns the list of sub categories for the category
@@ -41,7 +41,7 @@ class Category(object):
         Returns:
             :obj:`list` of :obj:`splitwise.category.Category`: List of sub categories
         """
-        return self.subcategories
+        pass
 
     def setId(self, id):
         """ Returns the id of the category
@@ -49,4 +49,4 @@ class Category(object):
         Returns:
             long: id of the category
         """
-        self.id = id
+        pass

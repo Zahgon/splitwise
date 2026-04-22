@@ -66,7 +66,7 @@ class SplitwiseBaseException(Exception):
           Args:
                 message(str): Exception message
         """
-        self._message = message
+        pass
 
 
 class SplitwiseException(SplitwiseBaseException):

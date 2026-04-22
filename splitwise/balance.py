@@ -19,7 +19,7 @@ class Balance(object):
         Returns:
             str: Currency code of the balance
         """
-        return self.currency_code
+        pass
 
     def getAmount(self):
         """ Returns the amount of the balance
@@ -27,4 +27,4 @@ class Balance(object):
         Returns:
             str: Amount of the balance
         """
-        return self.amount
+        pass

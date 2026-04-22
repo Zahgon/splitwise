@@ -26,7 +26,7 @@ class Debt(object):
         Returns:
             long: From user in the debt
         """
-        return self.fromUser
+        pass
 
     def getToUser(self):
         """ Returns the to user in the debt
@@ -34,7 +34,7 @@ class Debt(object):
         Returns:
             long: To user in the debt
         """
-        return self.toUser
+        pass
 
     def getAmount(self):
         """ Returns the amount in the debt
@@ -42,7 +42,7 @@ class Debt(object):
         Returns:
             long: Amount in the debt
         """
-        return self.amount
+        pass
 
     def getCurrencyCode(self):
         """ Returns the currency code in the debt
@@ -50,4 +50,4 @@ class Debt(object):
         Returns:
             long: Currency code in the debt
         """
-        return self.currency_code
+        pass

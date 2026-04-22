@@ -49,7 +49,7 @@ class User(object):
         Returns:
             long: ID of the user
         """
-        return self.id
+        pass
 
     def getFirstName(self):
         """ Returns first name of the user
@@ -57,7 +57,7 @@ class User(object):
         Returns:
             str: First name of the user
         """
-        return self.first_name
+        pass
 
     def getLastName(self):
         """ Returns last name of the user
@@ -65,7 +65,7 @@ class User(object):
         Returns:
             str: Last name of the user
         """
-        return self.last_name
+        pass
 
     def getEmail(self):
         """ Returns email of the user
@@ -73,7 +73,7 @@ class User(object):
         Returns:
             str: Email of the user
         """
-        return self.email
+        pass
 
     def getRegistrationStatus(self):
         """ Returns registration status of the user
@@ -81,7 +81,7 @@ class User(object):
         Returns:
             str: Registration status of the user
         """
-        return self.registration_status
+        pass
 
     def getPicture(self):
         """ Returns profile picture of the user
@@ -89,7 +89,7 @@ class User(object):
         Returns:
             :obj:`splitwise.picture.Picture`: Picture of the user
         """
-        return self.picture
+        pass
 
     def setFirstName(self, first_name):
         """ Sets the first name of the user
@@ -97,7 +97,7 @@ class User(object):
         Agrs:
             first_name(str): First name of the user
         """
-        self.first_name = first_name
+        pass
 
     def setLastName(self, last_name):
         """ Sets the last name of the user
@@ -105,7 +105,7 @@ class User(object):
         Agrs:
             last_name(str): Last name of the user
         """
-        self.last_name = last_name
+        pass
 
     def setEmail(self, email):
         """ Sets the email of the user
@@ -113,7 +113,7 @@ class User(object):
         Agrs:
             email(str): Email of the user
         """
-        self.email = email
+        pass
 
     def setId(self, id):
         """ Sets the id of the user
@@ -121,7 +121,7 @@ class User(object):
         Agrs:
             id(long): ID of the user
         """
-        self.id = id
+        pass
 
     def __getattr__(self, item):
         return None
@@ -155,7 +155,7 @@ class CurrentUser(User):
         Returns:
             str: Default currency of the user
         """
-        return self.default_currency
+        pass
 
     def getLocale(self):
         """ Returns locale of the user
@@ -163,7 +163,7 @@ class CurrentUser(User):
         Returns:
             str: locale of the user
         """
-        return self.locale
+        pass
 
     def getDateFormat(self):
         """ Returns Date format used by the user
@@ -171,7 +171,7 @@ class CurrentUser(User):
         Returns:
             str: Date format used by the user
         """
-        return self.date_format
+        pass
 
     def getDefaultGroupId(self):
         """ Returns default group id the user
@@ -179,7 +179,7 @@ class CurrentUser(User):
         Returns:
             long: default group id the user
         """
-        return self.default_group_id
+        pass
 
 
 class Friend(User):
@@ -223,7 +223,7 @@ class Friend(User):
         Returns:
             str: last updated date of the user
         """
-        return self.updated_at
+        pass
 
     def getBalances(self):
         """ Returns balances of the user
@@ -231,7 +231,7 @@ class Friend(User):
         Returns:
             :obj:`list` of :obj:`splitwise.balance.Balance`: List of balances
         """
-        return self.balances
+        pass
 
     def getGroups(self):
         """ Returns balances of the user
@@ -239,7 +239,7 @@ class Friend(User):
         Returns:
             :obj:`list` of :obj:`splitwise.group.Group`: List of groups
         """
-        return self.groups
+        pass
 
 
 class ExpenseUser(User):
@@ -270,7 +270,7 @@ class ExpenseUser(User):
         Returns:
             str: paid share of the user
         """
-        return self.paid_share
+        pass
 
     def getOwedShare(self):
         """ Returns owed share of the user
@@ -278,7 +278,7 @@ class ExpenseUser(User):
         Returns:
             str: owed share of the user
         """
-        return self.owed_share
+        pass
 
     def getNetBalance(self):
         """ Returns net balance of the user
@@ -286,7 +286,7 @@ class ExpenseUser(User):
         Returns:
             str: net balance of the user
         """
-        return self.net_balance
+        pass
 
     def setPaidShare(self, paid_share):
         """ Sets the paid share of the user
@@ -294,7 +294,7 @@ class ExpenseUser(User):
         Args:
             paid_share(str): Paid share share of the user
         """
-        self.paid_share = paid_share
+        pass
 
     def setOwedShare(self, owed_share):
         """ Sets the owed share of the user
@@ -302,4 +302,4 @@ class ExpenseUser(User):
         Args:
             owed_share(str): Owed share share of the user
         """
-        self.owed_share = owed_share
+        pass

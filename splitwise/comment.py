@@ -39,8 +39,7 @@ class Comment(object):
         Returns:
             str: Comment's Id
         """
-
-        return self.id
+        pass
 
     def getContent(self):
         """ Returns comment message
@@ -48,8 +47,7 @@ class Comment(object):
         Returns:
             str: Content of the comment
         """
-
-        return self.content
+        pass
 
     def getCommentType(self):
         """ Returns comment type
@@ -57,8 +55,7 @@ class Comment(object):
         Returns:
             str: Comment type
         """
-
-        return self.comment_type
+        pass
 
     def getRelationType(self):
         """ Returns relation type of the comment
@@ -66,8 +63,7 @@ class Comment(object):
         Returns:
             str: Relation type of the comment
         """
-
-        return self.relation_type
+        pass
 
     def getRelationId(self):
         """ Returns relation id
@@ -75,8 +71,7 @@ class Comment(object):
         Returns:
             str: Relation Id
         """
-
-        return self.relation_id
+        pass
 
     def getCreatedAt(self):
         """ Returns datetime at which comment was created
@@ -84,8 +79,7 @@ class Comment(object):
         Returns:
             datetime: Comment's creation date
         """
-
-        return self.created_at
+        pass
 
     def getDeletedAt(self):
         """ Returns datetime at which comment was deleted
@@ -93,8 +87,7 @@ class Comment(object):
         Returns:
             datetime: Comment's deletion date
         """
-
-        return self.deleted_at
+        pass
 
     def getCommentedUser(self):
         """ Returns commented user's details
@@ -102,5 +95,4 @@ class Comment(object):
         Returns:
             :obj:`splitwise.user.User`: Commented user object
         """
-
-        return self.user
+        pass

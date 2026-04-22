@@ -30,7 +30,7 @@ class Picture(object):
         Returns:
             str: Link to small size picture of the user
         """
-        return self.small
+        pass
 
     def getMedium(self):
         """ Returns the link to medium size picture of the user
@@ -38,7 +38,7 @@ class Picture(object):
         Returns:
             str: Link to medium size picture of the user
         """
-        return self.medium
+        pass
 
     def getLarge(self):
         """ Returns the link to large size picture of the user
@@ -46,4 +46,4 @@ class Picture(object):
         Returns:
             str: Link to large size picture of the user
         """
-        return self.large
+        pass

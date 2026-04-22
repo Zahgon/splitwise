@@ -19,7 +19,7 @@ class Currency(object):
         Returns:
             str: code of the currency
         """
-        return self.code
+        pass
 
     def getUnit(self):
         """ Returns the unit of the currency
@@ -27,4 +27,4 @@ class Currency(object):
         Returns:
             str: unit of the currency
         """
-        return self.unit
+        pass

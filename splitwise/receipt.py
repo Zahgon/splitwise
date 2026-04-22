@@ -15,7 +15,7 @@ class Receipt(object):
         Returns:
             str: Link to original size picture of the receipt
         """
-        return self.original
+        pass
 
     def getLarge(self):
         """ Returns the link to large size picture of the receipt
@@ -23,4 +23,4 @@ class Receipt(object):
         Returns:
             str: Link to large size picture of the receipt
         """
-        return self.large
+        pass

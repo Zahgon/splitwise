@@ -71,7 +71,7 @@ class Group(object):
         Returns:
             long: ID of the group
         """
-        return self.id
+        pass
 
     def getName(self):
         """ Returns the name of the group
@@ -79,7 +79,7 @@ class Group(object):
         Returns:
             str: name of the group
         """
-        return self.name
+        pass
 
     def getCreatedAt(self):
         """ Returns the ISO 8601 create date time of the group
@@ -87,7 +87,7 @@ class Group(object):
         Returns:
             str: ISO 8601 create date time of the group
         """
-        return self.created_at
+        pass
 
     def getUpdatedAt(self):
         """ Returns the ISO 8601 update date time of the group
@@ -95,7 +95,7 @@ class Group(object):
         Returns:
             str: ISO 8601 update date time of the group
         """
-        return self.updated_at
+        pass
 
     def getWhiteBoard(self):
         """ Returns the whiteboard of the group
@@ -103,7 +103,7 @@ class Group(object):
         Returns:
             str: whiteboard of the group
         """
-        return self.whiteboard
+        pass
 
     def isSimplifiedByDefault(self):
         """ Returns if simplified by default
@@ -111,7 +111,7 @@ class Group(object):
         Returns:
             bool: simplified by default
         """
-        return self.simplify_by_default
+        pass
 
     def getMembers(self):
         """ Returns the list of group members
@@ -119,7 +119,7 @@ class Group(object):
         Returns:
             :obj:`list` of :obj:`splitwise.user.Friend`: List of members of the group
         """
-        return self.members
+        pass
 
     def getOriginalDebts(self):
         """ Returns the list of original debts
@@ -127,7 +127,7 @@ class Group(object):
         Returns:
             :obj:`list` of :obj:`splitwise.debt.Debt`: List of original debt of the group
         """
-        return self.original_debts
+        pass
 
     def getType(self):
         """ Returns the type of the group
@@ -135,7 +135,7 @@ class Group(object):
         Returns:
             str: type of the group
         """
-        return self.group_type
+        pass
 
     def getGroupType(self):
         """ Returns the type of the group
@@ -143,7 +143,7 @@ class Group(object):
         Returns:
             str: type of the group
         """
-        return self.group_type
+        pass
 
     def getSimplifiedDebts(self):
         """ Returns the list of simplified debts
@@ -151,7 +151,7 @@ class Group(object):
         Returns:
             :obj:`list` of :obj:`splitwise.debt.Debt`: List of simplified debt of the group
         """
-        return self.simplified_debts
+        pass
 
     def getInviteLink(self):
         """ Returns the invitation link of the group
@@ -159,7 +159,7 @@ class Group(object):
         Returns:
             str: invitation link of the group
         """
-        return self.invite_link
+        pass
 
     def setName(self, name):
         """ Sets the name of the group
@@ -167,7 +167,7 @@ class Group(object):
         Args:
             name(str): name of the group
         """
-        self.name = name
+        pass
 
     def setType(self, group_type):
         """ Sets the type of the group
@@ -175,7 +175,7 @@ class Group(object):
         Args:
             group_type(str): type of the group
         """
-        self.group_type = group_type
+        pass
 
     def setGroupType(self, group_type):
         """ Sets the type of the group
@@ -183,7 +183,7 @@ class Group(object):
         Args:
             group_type(str): type of the group
         """
-        self.group_type = group_type
+        pass
 
     def setWhiteBoard(self, whiteboard):
         """ Sets the whiteboard of the group
@@ -191,7 +191,7 @@ class Group(object):
         Args:
             whiteboard(str): whiteboard of the group
         """
-        self.whiteboard = whiteboard
+        pass
 
     def setCountryCode(self, country_code):
         """ Sets the country code of the group
@@ -199,7 +199,7 @@ class Group(object):
         Args:
             country_code(str): country code of the group
         """
-        self.country_code = country_code
+        pass
 
     def setMembers(self, members):
         """ Sets the members of the group
@@ -207,7 +207,7 @@ class Group(object):
         Args:
             members(:obj:`list` of :obj:`splitwise.user.Friend`): list of members of the group
         """
-        self.members = members
+        pass
 
     def addMember(self, member):
         """ Adds a member to the group
@@ -215,9 +215,7 @@ class Group(object):
         Args:
             member(:obj:`splitwise.user.Friend`): members of the group
         """
-        if not hasattr(self, 'members'):
-            self.members = []
-        self.members.append(member)
+        pass
 
 
 class FriendGroup(object):
@@ -244,7 +242,7 @@ class FriendGroup(object):
         Args:
             id(long): ID of the group
         """
-        self.id = id
+        pass
 
     def getId(self):
         """ Returns the id of the group
@@ -252,7 +250,7 @@ class FriendGroup(object):
         Returns:
             long: ID of the group
         """
-        return self.id
+        pass
 
     def getBalances(self):
         """ Returns the balances of the group
@@ -260,4 +258,4 @@ class FriendGroup(object):
         Returns:
             :obj:`list` of :obj:`splitwise.balance.Balance`: Balances of the group
         """
-        return self.balances
+        pass

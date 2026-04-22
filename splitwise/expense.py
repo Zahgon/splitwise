@@ -108,7 +108,7 @@ class Expense(object):
         Returns:
             long: ID of the expense
         """
-        return self.id
+        pass
 
     def getGroupId(self):
         """ Returns the GroupID of the expense
@@ -116,7 +116,7 @@ class Expense(object):
         Returns:
             long: GroupID of the expense
         """
-        return self.group_id
+        pass
 
     def getDescription(self):
         """ Returns the Description of the expense
@@ -124,7 +124,7 @@ class Expense(object):
         Returns:
             str: Description of the expense
         """
-        return self.description
+        pass
 
     def isRepeat(self):
         """ Returns if expense repeats
@@ -132,7 +132,7 @@ class Expense(object):
         Returns:
             bool: True if expense repeats, False otherwise
         """
-        return self.repeats
+        pass
 
     def getRepeatInterval(self):
         """ Returns the repeat interval of the expense
@@ -140,7 +140,7 @@ class Expense(object):
         Returns:
             str: Repeat interval of expense
         """
-        return self.repeat_interval
+        pass
 
     def getEmailReminder(self):
         """ Returns if email reminder is set
@@ -148,7 +148,7 @@ class Expense(object):
         Returns:
             bool: True if email reminder is set, False otherwise
         """
-        return self.email_reminder
+        pass
 
     def getEmailReminderInAdvance(self):
         """ Returns the email reminder in advance of the expense
@@ -156,7 +156,7 @@ class Expense(object):
         Returns:
             int: email reminder in advance of expense
         """
-        return self.email_reminder_in_advance
+        pass
 
     def getNextRepeat(self):
         """ Returns the next repeat of the expense
@@ -164,7 +164,7 @@ class Expense(object):
         Returns:
             str: next repeat of expense
         """
-        return self.next_repeat
+        pass
 
     def getDetails(self):
         """ Returns the details of the expense
@@ -172,7 +172,7 @@ class Expense(object):
         Returns:
             str: details of expense
         """
-        return self.details
+        pass
 
     def getCommentsCount(self):
         """ Returns the comment count of the expense
@@ -180,7 +180,7 @@ class Expense(object):
         Returns:
             int: comment count of expense
         """
-        return self.comments_count
+        pass
 
     def getPayment(self):
         """ Returns if payment is done in expense
@@ -188,7 +188,7 @@ class Expense(object):
         Returns:
             bool: True if payment done, False otherwise
         """
-        return self.payment
+        pass
 
     def getCreationMethod(self):
         """ Returns the creation method of the expense
@@ -196,7 +196,7 @@ class Expense(object):
         Returns:
             str: creation method of expense
         """
-        return self.creation_method
+        pass
 
     def getTransactionMethod(self):
         """ Returns the transaction method of the expense
@@ -204,7 +204,7 @@ class Expense(object):
         Returns:
             str: transaction method of expense
         """
-        return self.transaction_method
+        pass
 
     def getTransactionConfirmed(self):
         """ Returns if transaction is confirmed in expense
@@ -212,7 +212,7 @@ class Expense(object):
         Returns:
             bool: True if transaction confirmed, False otherwise
         """
-        return self.transaction_confirmed
+        pass
 
     def getCost(self):
         """ Returns the amount of the expense
@@ -220,7 +220,7 @@ class Expense(object):
         Returns:
             str: amount of expense
         """
-        return self.cost
+        pass
 
     def getCurrencyCode(self):
         """ Returns the currency code of the expense
@@ -228,7 +228,7 @@ class Expense(object):
         Returns:
             str: currency code of expense
         """
-        return self.currency_code
+        pass
 
     def getCreatedBy(self):
         """ Returns the user who created the expense
@@ -236,7 +236,7 @@ class Expense(object):
         Returns:
             :obj:`splitwise.user.User`: User who created the expense
         """
-        return self.created_by
+        pass
 
     def getDate(self):
         """ Returns the date of the expense
@@ -244,7 +244,7 @@ class Expense(object):
         Returns:
             str: date of expense
         """
-        return self.date
+        pass
 
     def getCreatedAt(self):
         """ Returns the created at date of the expense
@@ -252,7 +252,7 @@ class Expense(object):
         Returns:
             str: created at date of expense
         """
-        return self.created_at
+        pass
 
     def getUpdatedAt(self):
         """ Returns the updated at date of the expense
@@ -260,7 +260,7 @@ class Expense(object):
         Returns:
             str: updated at date of expense
         """
-        return self.updated_at
+        pass
 
     def getDeletedAt(self):
         """ Returns the deleted at date of the expense
@@ -268,7 +268,7 @@ class Expense(object):
         Returns:
             str: deleted at date of expense
         """
-        return self.deleted_at
+        pass
 
     def getReceipt(self):
         """ Returns the receipt of the expense
@@ -276,7 +276,7 @@ class Expense(object):
         Returns:
             :obj:`splitwise.receipt.Receipt`: receipt of the expense
         """
-        return self.receipt
+        pass
 
     def getCategory(self):
         """ Returns the category of the expense
@@ -284,7 +284,7 @@ class Expense(object):
         Returns:
             :obj:`splitwise.category.Category`: category of the expense
         """
-        return self.category
+        pass
 
     def getUpdatedBy(self):
         """ Returns the user who updated the expense
@@ -292,7 +292,7 @@ class Expense(object):
         Returns:
             :obj:`splitwise.user.User`: User who updated the expense
         """
-        return self.updated_by
+        pass
 
     def getDeletedBy(self):
         """ Returns the user who deleted the expense
@@ -300,7 +300,7 @@ class Expense(object):
         Returns:
             :obj:`splitwise.user.User`: User who deleted the expense
         """
-        return self.deleted_by
+        pass
 
     def getUsers(self):
         """ Returns the list of users in the expense along with balance
@@ -308,7 +308,7 @@ class Expense(object):
         Returns:
             :obj:`list` of :obj:`splitwise.user.ExpenseUser`: list of users in the expense along with balance
         """
-        return self.users
+        pass
 
     def getExpenseBundleId(self):
         """ Returns the expense bundle id of the expense
@@ -316,7 +316,7 @@ class Expense(object):
         Returns:
             long: expense bundle id of expense
         """
-        return self.expense_bundle_id
+        pass
 
     def getFriendshipId(self):
         """ Returns the friendship id of the expense
@@ -324,7 +324,7 @@ class Expense(object):
         Returns:
             long: friendship id of expense
         """
-        return self.friendship_id
+        pass
 
     def getRepayments(self):
         """ Returns the list of repayments
@@ -332,7 +332,7 @@ class Expense(object):
         Returns:
             :obj:`list` of :obj:`splitwise.debt.Debt`: list of debts
         """
-        return self.repayments
+        pass
 
     def getReceiptPath(self):
         """ Returns the receipt of the expense
@@ -340,8 +340,7 @@ class Expense(object):
         Returns:
             string: path to the receipt file
         """
-
-        return self.receiptPath
+        pass
 
     def getTransactionId(self):
         """ Returns the transaction id of the expense
@@ -349,7 +348,7 @@ class Expense(object):
         Returns:
             long: Transaction ID of the expense
         """
-        return self.transaction_id
+        pass
 
     def setId(self, id):
         """ Sets the id of the expense
@@ -357,7 +356,7 @@ class Expense(object):
         Args:
             id(long): ID of the expense
         """
-        self.id = id
+        pass
 
     def setGroupId(self, id):
         """ Sets the group id of the expense
@@ -365,7 +364,7 @@ class Expense(object):
         Args:
             id(long): Group ID of the expense
         """
-        self.group_id = id
+        pass
 
     def setDescription(self, desc):
         """ Sets the description of the expense
@@ -373,7 +372,7 @@ class Expense(object):
         Args:
             desc(str): description of the expense
         """
-        self.description = desc
+        pass
 
     def setPayment(self, payment):
         """ Sets the payment of the expense
@@ -381,7 +380,7 @@ class Expense(object):
         Args:
             payment(bool): payment of the expense
         """
-        self.payment = payment
+        pass
 
     def setCost(self, cost):
         """ Sets the cost of the expense
@@ -389,7 +388,7 @@ class Expense(object):
         Args:
             cost(str): cost of the expense
         """
-        self.cost = cost
+        pass
 
     def setFriendshipId(self, f_id):
         """ Sets the friendship id of the expense
@@ -397,7 +396,7 @@ class Expense(object):
         Args:
             f_id(long): friendship id of the expense
         """
-        self.friendship_id = f_id
+        pass
 
     def setCreationMethod(self, creation_method):
         """ Sets the creation method of the expense
@@ -405,7 +404,7 @@ class Expense(object):
         Args:
             creation_method(str): creation method of the expense
         """
-        self.creation_method = creation_method
+        pass
 
     def setDate(self, date):
         """ Sets the date of the expense
@@ -413,7 +412,7 @@ class Expense(object):
         Args:
             date(str): date of the expense
         """
-        self.date = date
+        pass
 
     def setRepeatInterval(self, repeat_interval):
         """ Sets to repeat the interval of expense
@@ -421,7 +420,7 @@ class Expense(object):
         Args:
             repeat_interval(str): repeat interval of the expense
         """
-        self.repeat_interval = repeat_interval
+        pass
 
     def setCurrencyCode(self, currency_code):
         """ Sets the currency code of the expense
@@ -429,7 +428,7 @@ class Expense(object):
         Args:
             currency_code(str): currency code of the expense
         """
-        self.currency_code = currency_code
+        pass
 
     def setCategory(self, category):
         """ Sets to category of the expense
@@ -437,7 +436,7 @@ class Expense(object):
         Args:
             category(:obj:`splitwise.category.Category`): category of the expense
         """
-        self.category = category
+        pass
 
     def setUsers(self, users):
         """ Sets to users of the expense
@@ -445,7 +444,7 @@ class Expense(object):
         Args:
             users(:obj:`list` of :obj:`splitwise.user.ExpenseUser`): List of users
         """
-        self.users = users
+        pass
 
     def addUser(self, user):
         """ Add a user to the expense
@@ -453,9 +452,7 @@ class Expense(object):
         Args:
             user(:obj:`splitwise.user.ExpenseUser`): user to add to expense
         """
-        if not self.users:
-            self.users = []
-        self.users.append(user)
+        pass
 
     def setSplitEqually(self, should_split=True):
         """ Set if expense should be split equally. Note that group_id should be set to use this
@@ -463,7 +460,7 @@ class Expense(object):
         Args:
             should_split(bool, optional): Should the expense be split equally. Default value is True
         """
-        self.split_equally = should_split
+        pass
 
     def setReceipt(self, receipt):
         """ Sets the receipt of the expense
@@ -471,8 +468,7 @@ class Expense(object):
         Args:
             receipt(string): path to the receipt file
         """
-
-        self.receiptPath = receipt
+        pass
 
     def setDetails(self, details):
         """  Sets the details of the expense
@@ -480,7 +476,7 @@ class Expense(object):
         Returns:
             details(string): details of the expense
         """
-        self.details = details
+        pass
 
     def __getattr__(self, item):
         return None

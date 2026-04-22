@@ -18,4 +18,4 @@ class SplitwiseError(object):
         Returns:
             :obj:`json`: JSON error object
         """
-        return self.errors
+        pass

@@ -32,56 +32,49 @@ class Notification(object):
         Returns:
             str: Notification's Id
         """
-
-        return self.id
+        pass
 
     def getContent(self):
         """ Returns message
         Returns:
             str: Content of the notification - text and HTML.
         """
-
-        return self.content
+        pass
 
     def getType(self):
         """ Returns Notification type
         Returns:
             long: Notification type
         """
-
-        return self.type
+        pass
 
     def getCreatedBy(self):
         """ Returns id who triggered Notification was created
         Returns:
             long: Notification's creator id
         """
-
-        return self.created_by
+        pass
 
     def getCreatedAt(self):
         """ Returns datetime at which notification was created
         Returns:
             datetime: Notification's creation date
         """
-
-        return self.created_at
+        pass
 
     def getImageShape(self):
         """ Returns shape of image
         Returns:
             string: Image shape, ie square
         """
-
-        return self.image_shape
+        pass
 
     def getImageUrl(self):
         """ Returns url of image
         Returns:
             string: Image url
         """
-
-        return self.image_url
+        pass
 
 
 class Source(object):
@@ -108,18 +101,18 @@ class Source(object):
         Returns:
             str: Notification Source's Type, ie Expense
         """
-        return self.type
+        pass
 
     def getId(self):
         """ Returns Notification Source's Id
         Returns:
             long: Notification Source's Id
         """
-        return self.id
+        pass
 
     def getUrl(self):
         """ Returns Notification Source's Url
         Returns:
             str: Notification Source's Url
         """
-        return self.url
+        pass
